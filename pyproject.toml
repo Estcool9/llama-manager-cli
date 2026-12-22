@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llama-manager-cli"
+version = "0.1.0"
+description = "Cross-platform CLI for llama.cpp servers and GGUF model discovery"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Estcool9" }]
+dependencies = []
+
+[project.scripts]
+llmctl = "llm_manager_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
